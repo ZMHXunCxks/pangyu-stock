@@ -4,10 +4,12 @@ Windows 本机 A 股行情工作台、桌面悬浮窗及模拟测试工具。
 
 ## 下载
 
-- [胖鱼短线量化 2.10.1.exe](https://github.com/ZMHXunCxks/pangyu-stock/releases/download/untagged-b65be57efd895a3da6f8/2.10.1.exe)
-- [中文文件名保留包（解压后安装）](https://github.com/ZMHXunCxks/pangyu-stock/releases/download/untagged-b65be57efd895a3da6f8/2.10.1.zip)
-- [胖鱼短线量化 2.10.1 离线测试.zip](https://github.com/ZMHXunCxks/pangyu-stock/releases/download/untagged-b65be57efd895a3da6f8/PangYu-2.10.1-Offline.zip)
-- [SHA256SUMS.txt](https://github.com/ZMHXunCxks/pangyu-stock/releases/download/untagged-b65be57efd895a3da6f8/SHA256SUMS.txt)
+GitHub 会简化中文附件名。需要完整中文文件名时，请下载中文文件名保留包，解压得到「胖鱼短线量化 2.10.1.exe」。
+
+- [胖鱼短线量化 2.10.1.exe](https://github.com/ZMHXunCxks/pangyu-stock/releases/download/v2.10.1-cn/2.10.1.exe)
+- [中文文件名保留包（解压后安装）](https://github.com/ZMHXunCxks/pangyu-stock/releases/download/v2.10.1-cn/2.10.1.zip)
+- [胖鱼短线量化 2.10.1 离线测试.zip](https://github.com/ZMHXunCxks/pangyu-stock/releases/download/v2.10.1-cn/PangYu-2.10.1-Offline.zip)
+- [SHA256SUMS.txt](https://github.com/ZMHXunCxks/pangyu-stock/releases/download/v2.10.1-cn/SHA256SUMS.txt)
 
 ## 打开后能做什么
 
