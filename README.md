@@ -1,30 +1,29 @@
-# 胖鱼短线量化 2.10.1
+# 胖鱼短线量化 2.10.2
 
-Windows 本机 A 股行情工作台、桌面悬浮窗及模拟测试工具。
+Windows 本机 A 股行情工作台、桌面悬浮窗及离线演练工具。供模拟研究使用，不连接券商下单。
 
-## 小猫全身图版下载
+## 下载 2.10.2
 
-完整说明共 14 章。打开使用指引，点完整说明，第 11–14 章分别介绍持仓、分时图、离线测试和超短线。要保留安装包中文名，请下载中文文件名保留包并解压。
+- [Windows x64 安装程序](https://github.com/ZMHXunCxks/pangyu-stock/releases/download/v2.10.2/PangYu-2.10.2-Windows.exe)
+- [中文文件名保留包，解压后安装](https://github.com/ZMHXunCxks/pangyu-stock/releases/download/v2.10.2/PangYu-2.10.2-Windows.zip)
+- [离线演练工具，完整解压后运行](https://github.com/ZMHXunCxks/pangyu-stock/releases/download/v2.10.2/PangYu-2.10.2-Offline.zip)
+- [SHA256 校验文件](https://github.com/ZMHXunCxks/pangyu-stock/releases/download/v2.10.2/SHA256SUMS.txt)
+- [本次更新说明](https://github.com/ZMHXunCxks/pangyu-stock/releases/tag/v2.10.2) · [上一版 2.10.1](https://github.com/ZMHXunCxks/pangyu-stock/releases/tag/v2.10.1-cat)
 
-- [胖鱼短线量化 2.10.1.exe](https://github.com/ZMHXunCxks/pangyu-stock/releases/download/v2.10.1-cat/PangYu-2.10.1-Cat.exe)
-- [中文文件名保留包（解压后安装）](https://github.com/ZMHXunCxks/pangyu-stock/releases/download/v2.10.1-cat/PangYu-2.10.1-Cat.zip)
-- [胖鱼短线量化 2.10.1 离线测试.zip](https://github.com/ZMHXunCxks/pangyu-stock/releases/download/v2.10.1-cat/PangYu-2.10.1-Offline.zip)
-- [SHA256SUMS.txt](https://github.com/ZMHXunCxks/pangyu-stock/releases/download/v2.10.1-cat/SHA256SUMS.txt)
+## 这次更新了什么
 
-## 打开后能做什么
-
-- **工作台**　同一只股票只显示一个当前结论。简明模式先看原因、价格和下一步，专业模式可查详细依据。
-- **分时图**　开盘和收盘竞价分区显示。今天尚无有效价格时按时段回看带日期的旧图。资料不全时不补造价格。
-- **提醒价**　手工记录每股成本、可卖数量和计划，按股票设置提醒。金额差额未扣交易费用。价格提醒不能保证成交。
-- **悬浮窗**　在桌面查看最新提示。行情过期、断线或数据冲突时先重新核对。
-- **模拟练习**　内置 21 个演练。还可以用自己的虚构数据运行离线表格，比较预期和实际提示。
+- **重新进入就检查**　回到页面、重新选择股票、展开小窗时按最新资料判断。开盘竞价、午休、收盘竞价和盘后分别提示。
+- **持仓和股数**　在建议卡记录持仓、可卖股数、止盈止损。没买过可填写买入预算。建议不会自动扣减持仓，成交后请按实际情况更新。
+- **就近解释**　把鼠标停在虚线词上即可查看含义。手机轻触查看。
+- **涨跌幅研究**　在“历史研究”的“本地学习”中查看估计与实际差了多少。竞价参考价未必等于最终价格。缺少可靠资料、交易日历不全或历史检验没通过时，建议卡不显示预测点数。
+- **模拟演练**　内置 21 个场景，离线表格工具用于基础规则核对。测试数据不能证明真实预测效果。
 
 ## 第一次使用
 
 1. 下载上方的 EXE 安装包。升级前请先备份旧安装目录中的 data 文件夹。公开版没有代码签名，请确认来源并核对文件校验值后再决定是否运行。
 2. 在线行情需要自行取得可用的同花顺行情接口密钥，按安装提示输入。行情服务可能存在费用、额度、延迟及使用限制，发布包不提供账号或密钥。
-3. 打开桌面的“胖鱼短线量化 2.10.1 网页端”，本机浏览器访问 http://127.0.0.1:8000/ 。初始登录信息见安装目录的《使用说明.txt》。先用“模拟演练”试一遍。
-4. 需要小窗时打开“胖鱼短线量化 2.10.1”。不需要行情时可以只下载 ZIP，完整解压后双击“运行测试.cmd”。修改“测试数据.csv”后可重复测试。
+3. 打开桌面的“胖鱼短线量化 2.10.2 网页端”，本机浏览器访问 http://127.0.0.1:8000/ 。初始登录信息见安装目录的《使用说明.txt》。先用“模拟演练”试一遍。
+4. 需要小窗时打开“胖鱼短线量化 2.10.2”。不需要行情时可以只下载 ZIP，完整解压后双击“运行测试.cmd”。修改“测试数据.csv”后可重复测试。
 
 ## 安全与数据
 
