@@ -1,18 +1,13 @@
-# 胖鱼短线
+# 胖鱼短线量化 2.10.1
 
-Windows 本机 A 股行情工作台与桌面悬浮窗，用来观察分时、记录模拟持仓、练习看懂价格变化。软件不会连接券商下单。
+Windows 本机 A 股行情工作台、桌面悬浮窗及模拟测试工具。
 
-## 下载 2.10.1 R2
+## 下载
 
-R2 修复升级后图标仍显示紫色方块的问题，使用独立图标文件并在安装结束时刷新 Windows 图标。安装包、快捷方式、悬浮窗和网页统一更新，行情判断规则不变。
-
-| 想做什么 | 下载 |
-| --- | --- |
-| 在 Windows 64 位电脑上使用 | [下载安装程序](https://github.com/ZMHXunCxks/pangyu-stock/releases/download/v2.10.1-r2/PangYu-2.10.1-Windows-x64-Setup-R2.exe) |
-| 不登录，先试试各种行情 | [下载离线测试工具](https://github.com/ZMHXunCxks/pangyu-stock/releases/download/v2.10.1-r2/PangYu-2.10.1-Offline-Test.zip) |
-| 核对文件完整性 | [下载 SHA256SUMS.txt](https://github.com/ZMHXunCxks/pangyu-stock/releases/download/v2.10.1-r2/SHA256SUMS.txt) |
-
-[查看发布说明和附件](https://github.com/ZMHXunCxks/pangyu-stock/releases/tag/v2.10.1-r2)
+- [胖鱼短线量化 2.10.1.exe](https://github.com/ZMHXunCxks/pangyu-stock/releases/download/untagged-b65be57efd895a3da6f8/2.10.1.exe)
+- [中文文件名保留包（解压后安装）](https://github.com/ZMHXunCxks/pangyu-stock/releases/download/untagged-b65be57efd895a3da6f8/2.10.1.zip)
+- [胖鱼短线量化 2.10.1 离线测试.zip](https://github.com/ZMHXunCxks/pangyu-stock/releases/download/untagged-b65be57efd895a3da6f8/PangYu-2.10.1-Offline.zip)
+- [SHA256SUMS.txt](https://github.com/ZMHXunCxks/pangyu-stock/releases/download/untagged-b65be57efd895a3da6f8/SHA256SUMS.txt)
 
 ## 打开后能做什么
 
@@ -26,8 +21,8 @@ R2 修复升级后图标仍显示紫色方块的问题，使用独立图标文�
 
 1. 下载上方的 EXE 安装包。升级前请先备份旧安装目录中的 data 文件夹。公开版没有代码签名，请确认来源并核对文件校验值后再决定是否运行。
 2. 在线行情需要自行取得可用的同花顺行情接口密钥，按安装提示输入。行情服务可能存在费用、额度、延迟及使用限制，发布包不提供账号或密钥。
-3. 打开桌面的“胖鱼2.0网页端”，本机浏览器访问 http://127.0.0.1:8000/ 。初始登录信息见安装目录的《使用说明.txt》。先用“模拟演练”试一遍。
-4. 需要小窗时打开“胖鱼悬浮窗”。不需要行情时可以只下载 ZIP，完整解压后双击“运行测试.cmd”。修改“测试数据.csv”后可重复测试。
+3. 打开桌面的“胖鱼短线量化 2.10.1 网页端”，本机浏览器访问 http://127.0.0.1:8000/ 。初始登录信息见安装目录的《使用说明.txt》。先用“模拟演练”试一遍。
+4. 需要小窗时打开“胖鱼短线量化 2.10.1”。不需要行情时可以只下载 ZIP，完整解压后双击“运行测试.cmd”。修改“测试数据.csv”后可重复测试。
 
 ## 安全与数据
 
