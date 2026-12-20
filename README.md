@@ -2,14 +2,14 @@
 
 Windows 本机 A 股行情工作台、桌面悬浮窗及模拟测试工具。
 
-## 教程修订版下载
+## 超短线版下载
 
-完整说明共 13 章。打开使用指引，点完整说明，第 11–13 章分别介绍持仓、分时图、离线测试。要保留安装包中文名，请下载中文文件名保留包并解压。
+完整说明共 14 章。打开使用指引，点完整说明，第 11–14 章分别介绍持仓、分时图、离线测试和超短线。要保留安装包中文名，请下载中文文件名保留包并解压。
 
-- [胖鱼短线量化 2.10.1.exe](https://github.com/ZMHXunCxks/pangyu-stock/releases/download/v2.10.1-guide/PangYu-2.10.1-Guide.exe)
-- [中文文件名保留包（解压后安装）](https://github.com/ZMHXunCxks/pangyu-stock/releases/download/v2.10.1-guide/PangYu-2.10.1-Guide.zip)
-- [胖鱼短线量化 2.10.1 离线测试.zip](https://github.com/ZMHXunCxks/pangyu-stock/releases/download/v2.10.1-guide/PangYu-2.10.1-Offline.zip)
-- [SHA256SUMS.txt](https://github.com/ZMHXunCxks/pangyu-stock/releases/download/v2.10.1-guide/SHA256SUMS.txt)
+- [胖鱼短线量化 2.10.1.exe](https://github.com/ZMHXunCxks/pangyu-stock/releases/download/v2.10.1-shortline/PangYu-2.10.1-Shortline.exe)
+- [中文文件名保留包（解压后安装）](https://github.com/ZMHXunCxks/pangyu-stock/releases/download/v2.10.1-shortline/PangYu-2.10.1-Shortline.zip)
+- [胖鱼短线量化 2.10.1 离线测试.zip](https://github.com/ZMHXunCxks/pangyu-stock/releases/download/v2.10.1-shortline/PangYu-2.10.1-Offline.zip)
+- [SHA256SUMS.txt](https://github.com/ZMHXunCxks/pangyu-stock/releases/download/v2.10.1-shortline/SHA256SUMS.txt)
 
 ## 打开后能做什么
 
