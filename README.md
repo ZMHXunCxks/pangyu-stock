@@ -2,15 +2,17 @@
 
 Windows 本机 A 股行情工作台与桌面悬浮窗，用来观察分时、记录模拟持仓、练习看懂价格变化。软件不会连接券商下单。
 
-## 下载 2.10.0
+## 下载 2.10.1
+
+本版启用蓝眼睛小猫照片图标。安装包、快捷方式、悬浮窗和网页统一更新，行情判断规则不变。
 
 | 想做什么 | 下载 |
 | --- | --- |
-| 在 Windows 64 位电脑上使用 | [下载安装程序](https://github.com/ZMHXunCxks/pangyu-stock/releases/download/v2.10.0/PangYu-2.10.0-Windows-x64-Setup.exe) |
-| 不登录，先试试各种行情 | [下载离线测试工具](https://github.com/ZMHXunCxks/pangyu-stock/releases/download/v2.10.0/PangYu-2.10.0-Offline-Test.zip) |
-| 核对文件完整性 | [下载 SHA256SUMS.txt](https://github.com/ZMHXunCxks/pangyu-stock/releases/download/v2.10.0/SHA256SUMS.txt) |
+| 在 Windows 64 位电脑上使用 | [下载安装程序](https://github.com/ZMHXunCxks/pangyu-stock/releases/download/v2.10.1/PangYu-2.10.1-Windows-x64-Setup.exe) |
+| 不登录，先试试各种行情 | [下载离线测试工具](https://github.com/ZMHXunCxks/pangyu-stock/releases/download/v2.10.1/PangYu-2.10.1-Offline-Test.zip) |
+| 核对文件完整性 | [下载 SHA256SUMS.txt](https://github.com/ZMHXunCxks/pangyu-stock/releases/download/v2.10.1/SHA256SUMS.txt) |
 
-[查看发布说明和附件](https://github.com/ZMHXunCxks/pangyu-stock/releases/tag/v2.10.0)
+[查看发布说明和附件](https://github.com/ZMHXunCxks/pangyu-stock/releases/tag/v2.10.1)
 
 ## 打开后能做什么
 
